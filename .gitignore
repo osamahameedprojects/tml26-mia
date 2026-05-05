@@ -1,0 +1,5 @@
+*.pt
+submission.csv
+runlogs/
+shadow_artifacts.npz
+.DS_Store
